@@ -20,8 +20,8 @@
 <tr>
 <td width="65%" valign="middle">
 
-```bash
-┌──[user@kali]
+<pre style="background-color: transparent; border: none; color: #e6edf3; padding: 0;">
+<code>┌──[user@kali]
 └─$ cat about_me.txt
 
 Name        : Scarlet-Crown
@@ -29,31 +29,35 @@ Role        : Software Developer
 Environment : Kali Linux
 Interests   : Software & Systems
 Focus       : Programming and Development
-Status      : Always Learning
-```
+Status      : Always Learning</code>
+</pre>
 
-I'm a developer and technology enthusiast interested in software development, Linux environments and computer systems.
+<p>I'm a developer and technology enthusiast interested in software development, Linux environments and computer systems.</p>
 
-I enjoy building personal projects, exploring programming languages and developing tools that improve my workflow.
+<p>I enjoy building personal projects, exploring programming languages and developing tools that improve my workflow.</p>
 
-**Areas of interest:**
-- Software development and programming.
-- Linux and system customization.
-- Vim configuration and plugin development.
-- Cybersecurity and computer systems.
+<b>Areas of interest:</b>
+<ul>
+  <li>Software development and programming.</li>
+  <li>Linux and system customization.</li>
+  <li>Vim configuration and plugin development.</li>
+  <li>Cybersecurity and computer systems.</li>
+</ul>
 
 </td>
 <td width="35%" align="center" valign="middle">
 
 <img src="https://cdn.simpleicons.org/kalilinux/E10600" width="145" alt="Kali Linux logo" />
 
-<br>
+<br><br>
 
 <img src="https://img.shields.io/badge/KALI_LINUX-0D0D0D?style=flat-square&logo=kalilinux&logoColor=E10600&labelColor=0D0D0D" />
 
 </td>
 </tr>
 </table>
+
+---
 
 ## `02 // TECHNOLOGIES & TOOLS`
 
@@ -80,23 +84,30 @@ I enjoy building personal projects, exploring programming languages and developi
 
 ## `03 // FEATURED PROJECTS`
 
-<div align="center">
+<pre style="background-color: transparent; border: none; color: #e6edf3; padding: 0;">
+<code>┌──[user@kali]
+└─$ ls -la ~/projects/
 
-<a href="https://github.com/Scarlet-Crown/vim-hexcolors">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Scarlet-Crown&repo=vim-hexcolors&bg_color=0D0D0D&title_color=E10600&text_color=CCCCCC&icon_color=E10600&border_color=E10600" alt="HexColors repository" />
-</a>
+drwxr-xr-x  Scarlet-Crown  vim-hexcolors</code>
+</pre>
 
-</div>
+**> HexColors — Vim Plugin**
 
-**HexColors — Vim Plugin**
+<pre style="background-color: transparent; border: none; color: #e6edf3; padding: 0;">
+<code>┌──[user@kali]
+└─$ cat ~/projects/vim-hexcolors/README.md
 
-A lightweight Vim plugin that detects hexadecimal color codes and displays visual color indicators directly inside the editor.
+A lightweight Vim plugin that detects hexadecimal color codes and 
+displays visual color indicators directly inside the editor.
 
-- Supports `#RGB` and `#RRGGBB`.
-- Uses Vim text properties.
-- Requires Vim 9.2+ with `+textprop` and `+termguicolors`.
+[+] Supports #RGB and #RRGGBB.
+[+] Uses Vim text properties.
+[+] Requires Vim 9.2+ with +textprop and +termguicolors.</code>
+</pre>
 
-[View repository →](https://github.com/Scarlet-Crown/vim-hexcolors)
+<p align="left">
+  <a href="https://github.com/Scarlet-Crown/vim-hexcolors"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D0D0D?style=for-the-badge&logo=github&logoColor=E10600" alt="View Repository" /></a>
+</p>
 
 ---
 
