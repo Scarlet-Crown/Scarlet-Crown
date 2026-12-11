@@ -6,11 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=48&text=SCARLET-CROWN%20%2F%2F%20SYSTEM%20ONLINE&fontSize=18&fontColor=0A0A0A&fontAlignY=52&fontAlign=50" width="100%" />
 
-<br>
-
-<img src="assets/Github 1.jpeg" width="720" alt="ASCII Red Hands Banner" />
-
-<br><br>
+<img src="assets/Github 1.jpeg" width="100%" alt="ASCII Red Hands Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Full-Stack+Development+%7C+Pentesting+%7C+Unix;scarlet%40linux:~%24+Python+%7C+Java+%7C+PHP+%7C+JS+%7C+SQL+%7C+AWS" alt="Terminal Banner" />
 
@@ -154,9 +150,7 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 
 <div align="center">
 
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="100%" alt="GitHub Streak" />
 
 </div>
 
