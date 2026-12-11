@@ -135,21 +135,15 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 
 ## <img src="https://img.shields.io/badge/04-E10600?style=flat-square" /> `CORE_DOMAINS & TELEMETRY`
 
-<div align="center">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="90%" alt="GitHub Streak" />
-
 </div>
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="middle>
       <img src="https://img.shields.io/badge/01-FULL--STACK_&_DATA-E10600?style=flat-square&labelColor=0A0A0A" alt="Full-Stack & Data" />
       <br><br>
       End-to-end full-stack development, relational databases, and cloud workflows with <b>Python (Django)</b>, <b>Java (Spring Boot)</b>, <b>PHP (Laravel)</b>, <b>JavaScript</b>, <b>Node.js</b>, <b>HTML/CSS</b>, <b>MySQL</b>, <b>SQLite</b>, <b>Oracle SQL</b>, and <b>AWS</b>.
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="middle>
       <img src="https://img.shields.io/badge/02-PENTESTING_&_UNIX-E10600?style=flat-square&labelColor=0A0A0A" alt="Pentesting & Unix" />
       <br><br>
       Pentesting practices, <b>Bash</b> automation, and Unix/Linux environments using <b>Vim</b>, <b>Git</b>, <b>GitHub</b>, and <b>Jira</b>.
