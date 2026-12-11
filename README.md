@@ -56,6 +56,59 @@ I enjoy building personal projects, exploring programming languages and developi
 </table>
 
 ---
+<!-- ========================================== -->
+<!-- SECTION: ABOUT ME - RED TERMINAL PANEL -->
+<!-- ========================================== -->
+
+### 🔴 About Me
+
+<table width="100%" style="border: 2px solid #E10600; background-color: #0D0D0D; padding: 15px;">
+  <tr>
+    <td width="65%" valign="middle">
+
+<pre style="color: #E10600; font-family: 'Fira Code', monospace; font-size: 13px; line-height: 1.7; background-color: #0D0D0D; border: none;"><code>user@kali:~$ cat about_me.txt
+
+<span style="color: #FFFFFF;">[ PROFILE INFORMATION ]</span>
+
+> Identity  : Scarlet-Crown
+> Role      : Software Developer
+> Status    : Online
+> Focus     : Software Development
+> Learning  : Python, C++, Java & Linux
+> Environment: Kali Linux / i3wm
+
+<span style="color: #FFFFFF;">[ CURRENT INTERESTS ]</span>
+
+> Linux Systems & Customization
+> Software Development
+> Vim Plugin Development
+> Cybersecurity
+
+<span style="color: #FFFFFF;">[ MOTTO ]</span>
+
+> "The quieter you become,
+> the more you are able to hear."
+
+<span style="color: #E10600;">user@kali:~$ _</span></code></pre>
+
+    </td>
+    <td width="35%" align="center" valign="middle">
+
+      <img src="https://cdn.simpleicons.org/kalilinux/E10600" width="175" alt="Kali Linux Dragon" />
+
+      <br><br>
+
+      <img src="https://img.shields.io/badge/KALI_LINUX-0D0D0D?style=flat-square&logo=kalilinux&logoColor=E10600" />
+
+      <br><br>
+
+      <sub><code style="color: #E10600;">LINUX ENVIRONMENT</code></sub>
+
+    </td>
+  </tr>
+</table>
+
+<br>
 
 ## `02 // TECHNOLOGIES & TOOLS`
 
