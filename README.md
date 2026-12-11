@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Software+Development+%7C+Databases+%7C+Unix+Systems;scarlet%40linux:~%24+Python+%7C+Java+%7C+JavaScript+%7C+SQL+%7C+Vim" alt="Terminal Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Full-Stack+Development+%7C+Pentesting+%7C+Unix;scarlet%40linux:~%24+Python+%7C+Java+%7C+JS+%7C+Node.js+%7C+SQL+%7C+AWS" alt="Terminal Banner" />
 
 </div>
 
@@ -20,13 +20,13 @@
 <tr>
 <td width="36%" align="center" valign="middle">
 
-<img src="https://cdn.simpleicons.org/linux/E10600" width="125" alt="Linux" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=110&text=UNIX&fontSize=44&fontColor=E10600&fontAlignY=55&fontAlign=50" width="220" alt="UNIX" />
 
 <br><br>
 
-<img src="https://img.shields.io/badge/KERNEL-LINUX_%2F_UNIX-E10600?style=flat-square&labelColor=0A0A0A" alt="Linux / Unix" />
+<img src="https://img.shields.io/badge/ROLE-FULL--STACK_%26_PENTESTING-E10600?style=flat-square&labelColor=0A0A0A" alt="Full-Stack & Pentesting" />
 <br>
-<img src="https://img.shields.io/badge/ROLE-SOFTWARE_DEV-E10600?style=flat-square&labelColor=0A0A0A" alt="Software Developer" />
+<img src="https://img.shields.io/badge/ENV-UNIX_%2F_LINUX-E10600?style=flat-square&labelColor=0A0A0A" alt="Unix / Linux" />
 <br>
 <img src="https://img.shields.io/badge/EDITOR-VIM_9.2+-E10600?style=flat-square&labelColor=0A0A0A" alt="Vim" />
 
@@ -35,12 +35,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=999999&color=E10600&background=0A0A0A&vCenter=true&width=480&height=28&lines=%3E+SYSTEM+STATUS+%2F%2F+CENTRAL+CORE" alt="System Status" />
 
-<p>Software developer focused on <b>backend engineering</b>, <b>relational databases</b>, and <b>Unix-like environments</b>. I build clean, reliable software and customize keyboard-driven Linux workflows from the terminal up.</p>
+<p><b>Full-Stack Developer</b> with a strong focus on end-to-end application development, relational databases, cloud deployments on <b>AWS</b>, and hands-on work in <b>pentesting</b> and Unix/Linux environments.</p>
 
 <ul>
-  <li><b>Backend & Web:</b> Application development with Python, Java, JavaScript, and Node.js.</li>
-  <li><b>Data Architecture:</b> Relational modeling and SQL optimization in MySQL, SQLite, and Oracle SQL.</li>
-  <li><b>Systems & Tooling:</b> Linux/Unix administration, Git workflows, and custom Vim plugin development.</li>
+  <li><b>Full-Stack Development:</b> Building complete applications and services with HTML, CSS, JavaScript, Node.js, Python, and Java.</li>
+  <li><b>Databases & Cloud:</b> Working with MySQL, SQLite, and Oracle SQL, alongside AWS infrastructure and Bash scripting.</li>
+  <li><b>Pentesting & Systems:</b> Practical pentesting workflows and Unix/Linux tooling from the terminal with Vim, Git, GitHub, and Jira.</li>
 </ul>
 
 </td>
@@ -58,15 +58,16 @@
       <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=E10600" alt="Python" />
       <img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=E10600" alt="Java" />
       <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=E10600" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Bash-0A0A0A?style=flat-square&logo=gnubash&logoColor=E10600" alt="Bash" />
       <img src="https://img.shields.io/badge/SQL-0A0A0A?style=flat-square&logo=postgresql&logoColor=E10600" alt="SQL" />
     </td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/WEB_&_RUNTIME-E10600?style=flat-square" alt="Web & Runtime" /></td>
+    <td><img src="https://img.shields.io/badge/FULL--STACK_&_WEB-E10600?style=flat-square" alt="Full-Stack & Web" /></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=E10600" alt="Node.js" />
-      <img src="https://img.shields.io/badge/HTML5-0A0A0A?style=flat-square&logo=html5&logoColor=E10600" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=flat-square&logo=css3&logoColor=E10600" alt="CSS3" />
+      <img src="https://img.shields.io/badge/HTML-0A0A0A?style=flat-square&logo=html5&logoColor=E10600" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-0A0A0A?style=flat-square&logo=css3&logoColor=E10600" alt="CSS" />
     </td>
   </tr>
   <tr>
@@ -78,8 +79,9 @@
     </td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/UNIX_&_LINUX-E10600?style=flat-square" alt="Unix & Linux" /></td>
+    <td><img src="https://img.shields.io/badge/CLOUD_&_SYSTEMS-E10600?style=flat-square" alt="Cloud & Systems" /></td>
     <td>
+      <img src="https://img.shields.io/badge/AWS-0A0A0A?style=flat-square&logo=amazonwebservices&logoColor=E10600" alt="AWS" />
       <img src="https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=E10600" alt="Linux" />
       <img src="https://img.shields.io/badge/Unix-0A0A0A?style=flat-square&logo=freebsd&logoColor=E10600" alt="Unix" />
       <img src="https://img.shields.io/badge/Kali_Linux-0A0A0A?style=flat-square&logo=kalilinux&logoColor=E10600" alt="Kali Linux" />
@@ -130,14 +132,14 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/01-BACKEND_&_DATA_ENGINEERING-E10600?style=flat-square&labelColor=0A0A0A" alt="Backend & Data" />
+      <img src="https://img.shields.io/badge/01-FULL--STACK_&_DATA-E10600?style=flat-square&labelColor=0A0A0A" alt="Full-Stack & Data" />
       <br><br>
-      Relational schema design, query optimization, and backend logic implementation using <b>Python</b>, <b>Java</b>, and <b>Node.js</b> backed by <b>MySQL</b>, <b>SQLite</b>, and <b>Oracle SQL</b>.
+      End-to-end full-stack development, relational databases, and cloud workflows with <b>Python</b>, <b>Java</b>, <b>JavaScript</b>, <b>Node.js</b>, <b>HTML/CSS</b>, <b>MySQL</b>, <b>SQLite</b>, <b>Oracle SQL</b>, and <b>AWS</b>.
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/02-UNIX_SYSTEMS_&_WORKFLOW-E10600?style=flat-square&labelColor=0A0A0A" alt="Unix Systems" />
+      <img src="https://img.shields.io/badge/02-PENTESTING_&_UNIX-E10600?style=flat-square&labelColor=0A0A0A" alt="Pentesting & Unix" />
       <br><br>
-      Tiling window manager customization, shell automation, and low-overhead development environments built around <b>Linux</b>, <b>Unix</b>, and custom <b>Vim</b> tooling.
+      Pentesting practices, <b>Bash</b> automation, and Unix/Linux environments using <b>Vim</b>, <b>Git</b>, <b>GitHub</b>, and <b>Jira</b>.
     </td>
   </tr>
 </table>
