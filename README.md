@@ -55,32 +55,6 @@ I enjoy building personal projects, exploring programming languages and developi
 </tr>
 </table>
 
----
-<!-- ========================================== -->
-<!-- SECCIÓN: SOBRE MÍ (ESTILO TERMINAL)        -->
-<!-- ========================================== -->
-### 🔴 About Me
-
-<table width="100%" style="border: 2px solid #e10600; background-color: #0d0d0d; border-radius: 8px; padding: 15px;">
-  <tr>
-    <td width="60%" valign="top">
-      <pre style="color: #e10600; font-family: 'Fira Code', monospace; font-size: 14px; line-height: 1.6;">
-<code>user@kali:~$ cat about_me.txt
-
-> Status   : Online
-> Role     : [Desarrollador / Estudiante / Hacker Ético]
-> Focus    : [Desarrollo Web, Ciberseguridad, etc.]
-> Learning : [Tecnología que estás aprendiendo]
-> Hobbies  : [Tus pasatiempos]
-> Quote    : "The quieter you become, the more you are able to hear."</code></pre>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <!-- REEMPLAZA ESTE ENLACE CON TU IMAGEN O MÁSCARA ASCII -->
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZpcXZ6b2Z6b2Z6b2Z6b2Z6b2Z6b2Z6b2Z6b2Z6b2Z6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKSjRrfIPjeiVyM/giphy.gif" width="200" style="border: 1px solid #e10600; border-radius: 5px;" alt="Cyberpunk"/>
-    </td>
-  </tr>
-</table>
-<br>
 ## `02 // TECHNOLOGIES & TOOLS`
 
 **PROGRAMMING LANGUAGES**
