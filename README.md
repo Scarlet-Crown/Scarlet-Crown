@@ -1,16 +1,17 @@
-<!-- ===================================================================== -->
-<!-- HEADER // HIGH-CONTRAST RED TERMINAL                                  -->
-<!-- ===================================================================== -->
-
 <div align="center">
+<table width="780">
+<tr>
+<td>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=48&text=SCARLET-CROWN%20%2F%2F%20SYSTEM%20ONLINE&fontSize=18&fontColor=0A0A0A&fontAlignY=52&fontAlign=50" width="100%" />
+<!-- ===================================================================== -->
+<!-- HEADER // COMPACT RED TERMINAL                                        -->
+<!-- ===================================================================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=44&text=SCARLET-CROWN%20%2F%2F%20SYSTEM%20ONLINE&fontSize=16&fontColor=0A0A0A&fontAlignY=52&fontAlign=50" width="100%" />
 
 <img src="assets/Github 1.jpeg" width="100%" alt="ASCII Red Hands Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Full-Stack+Development+%7C+Pentesting+%7C+Unix;scarlet%40linux:~%24+Python+%7C+Java+%7C+PHP+%7C+JS+%7C+SQL+%7C+AWS" alt="Terminal Banner" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=740&height=36&lines=scarlet%40linux:~%24+Full-Stack+Development+%7C+Pentesting+%7C+Unix;scarlet%40linux:~%24+Python+%7C+Java+%7C+PHP+%7C+JS+%7C+SQL+%7C+AWS" alt="Terminal Banner" />
 
 ---
 
@@ -18,9 +19,9 @@
 
 <table width="100%">
 <tr>
-<td width="36%" align="center" valign="middle">
+<td width="32%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=52&duration=1&pause=999999&color=E10600&background=0A0A0A&center=true&vCenter=true&width=220&height=75&lines=UNIX" alt="UNIX" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1&pause=999999&color=E10600&background=0A0A0A&center=true&vCenter=true&width=180&height=65&lines=UNIX" alt="UNIX" />
 
 <br>
 
@@ -31,11 +32,11 @@
 <img src="https://img.shields.io/badge/EDITOR-VIM_9.2+-E10600?style=flat-square&labelColor=0A0A0A" alt="Vim" />
 
 </td>
-<td width="64%" valign="middle">
+<td width="68%" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=999999&color=E10600&background=0A0A0A&vCenter=true&width=480&height=28&lines=%3E+SYSTEM+STATUS+%2F%2F+CENTRAL+CORE" alt="System Status" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=1&pause=999999&color=E10600&background=0A0A0A&vCenter=true&width=450&height=26&lines=%3E+SYSTEM+STATUS+%2F%2F+CENTRAL+CORE" alt="System Status" />
 
-<p><b>Full-Stack Developer</b> with a strong focus on end-to-end web architectures, backend frameworks, relational databases, cloud deployments on <b>AWS</b>, and hands-on work in <b>pentesting</b> and Unix/Linux environments.</p>
+<p><b>Full-Stack Developer</b> focused on end-to-end web architectures, backend frameworks, relational databases, cloud deployments on <b>AWS</b>, and hands-on work in <b>pentesting</b> and Unix/Linux environments.</p>
 
 <ul>
   <li><b>Full-Stack Development:</b> Building complete applications with Python (Django), Java (Spring Boot), PHP (Laravel), JavaScript, Node.js, HTML, and CSS.</li>
@@ -150,7 +151,9 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="100%" alt="GitHub Streak" />
+<br>
+
+<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="560" alt="GitHub Streak" />
 
 </div>
 
@@ -160,8 +163,9 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 <!-- FOOTER // END OF SESSION                                              -->
 <!-- ===================================================================== -->
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=34&section=footer&text=SCARLET-CROWN%20%2F%2F%20END%20OF%20FILE&fontSize=12&fontColor=0A0A0A&fontAlignY=55" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=36&section=footer&text=SCARLET-CROWN%20%2F%2F%20END%20OF%20FILE&fontSize=13&fontColor=0A0A0A&fontAlignY=55" width="100%" />
-
+</td>
+</tr>
+</table>
 </div>
