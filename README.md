@@ -1,51 +1,47 @@
 <!-- ===================================================================== -->
-<!-- HEADER // POLYBAR & CENTRAL CORE AESTHETIC                          -->
+<!-- HEADER // HIGH-CONTRAST RED TERMINAL                                  -->
 <!-- ===================================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=42&text=SYSTEM%20STATUS%20%2F%2F%20CENTRAL%20CORE&fontSize=15&fontColor=e10600&fontAlignY=52&fontAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=48&text=SCARLET-CROWN%20%2F%2F%20SYSTEM%20ONLINE&fontSize=18&fontColor=0A0A0A&fontAlignY=52&fontAlign=50" width="100%" />
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Software+Development+%7C+Databases+%7C+Unix+Systems;scarlet%40linux:~%24+Python+%7C+Java+%7C+JavaScript+%7C+SQL+%7C+Vim" alt="Terminal Banner" />
 
 </div>
 
-<pre><code>┌─(scarlet@linux)-[~/profile]
-└─$ fastfetch --config central-core.jsonc</code></pre>
-
 ---
 
-## `01 // SYSTEM_SPEC & IDENTITY`
+## <img src="https://img.shields.io/badge/01-E10600?style=flat-square" /> `ABOUT ME // SYSTEM_SPEC`
 
 <table width="100%">
 <tr>
-<td width="40%" align="center" valign="middle">
+<td width="36%" align="center" valign="middle">
 
-<pre><code>        .---.
-       /     \
-      | () () |
-       \  ^  /
-        |||||
-      .-'   '-.
-     /  LINUX  \
-    |   UNIX    |
-     \  SYSTEM /
-      '-------'
+<img src="https://cdn.simpleicons.org/linux/E10600" width="125" alt="Linux" />
 
-[ SCARLET-CROWN // CORE ]</code></pre>
+<br><br>
+
+<img src="https://img.shields.io/badge/KERNEL-LINUX_%2F_UNIX-E10600?style=flat-square&labelColor=0A0A0A" alt="Linux / Unix" />
+<br>
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_DEV-E10600?style=flat-square&labelColor=0A0A0A" alt="Software Developer" />
+<br>
+<img src="https://img.shields.io/badge/EDITOR-VIM_9.2+-E10600?style=flat-square&labelColor=0A0A0A" alt="Vim" />
 
 </td>
-<td width="60%" valign="middle">
+<td width="64%" valign="middle">
 
-<pre><code>  SYSTEM STATUS // CENTRAL CORE
-─────────────────────────────────────────────
-  USER      // >>  Scarlet-Crown
-  ROLE      // >>  Software Developer
-  OS        // >>  Linux / Unix Environments
-  SHELL     // >>  zsh / POSIX sh
-  EDITOR    // >>  Vim (Custom Config)
-  FOCUS     // >>  Backend, Databases & Tooling
-  STATUS    // >>  Active // Building</code></pre>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1&pause=999999&color=E10600&background=0A0A0A&vCenter=true&width=480&height=28&lines=%3E+SYSTEM+STATUS+%2F%2F+CENTRAL+CORE" alt="System Status" />
 
-<p>Software developer specialized in backend architecture, relational database systems, and Unix-like environments. Focused on writing efficient code, optimizing SQL workflows, and crafting minimalist, keyboard-driven terminal setups.</p>
+<p>Software developer focused on <b>backend engineering</b>, <b>relational databases</b>, and <b>Unix-like environments</b>. I build clean, reliable software and customize keyboard-driven Linux workflows from the terminal up.</p>
+
+<ul>
+  <li><b>Backend & Web:</b> Application development with Python, Java, JavaScript, and Node.js.</li>
+  <li><b>Data Architecture:</b> Relational modeling and SQL optimization in MySQL, SQLite, and Oracle SQL.</li>
+  <li><b>Systems & Tooling:</b> Linux/Unix administration, Git workflows, and custom Vim plugin development.</li>
+</ul>
 
 </td>
 </tr>
@@ -53,16 +49,12 @@
 
 ---
 
-## `02 // TECH_STACK // MATRIX`
+## <img src="https://img.shields.io/badge/02-E10600?style=flat-square" /> `TECH STACK // ARSENAL`
 
 <table width="100%">
   <tr>
-    <th align="left" width="28%">CATEGORY</th>
-    <th align="left" width="72%">TECHNOLOGIES & TOOLS</th>
-  </tr>
-  <tr>
-    <td><code>LANGUAGES // >></code></td>
-    <td>
+    <td width="26%"><img src="https://img.shields.io/badge/LANGUAGES-E10600?style=flat-square" alt="Languages" /></td>
+    <td width="74%">
       <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=E10600" alt="Python" />
       <img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=E10600" alt="Java" />
       <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=E10600" alt="JavaScript" />
@@ -70,7 +62,7 @@
     </td>
   </tr>
   <tr>
-    <td><code>WEB_STACK // >></code></td>
+    <td><img src="https://img.shields.io/badge/WEB_&_RUNTIME-E10600?style=flat-square" alt="Web & Runtime" /></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=E10600" alt="Node.js" />
       <img src="https://img.shields.io/badge/HTML5-0A0A0A?style=flat-square&logo=html5&logoColor=E10600" alt="HTML5" />
@@ -78,7 +70,7 @@
     </td>
   </tr>
   <tr>
-    <td><code>DATABASES // >></code></td>
+    <td><img src="https://img.shields.io/badge/DATABASES-E10600?style=flat-square" alt="Databases" /></td>
     <td>
       <img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=E10600" alt="MySQL" />
       <img src="https://img.shields.io/badge/SQLite-0A0A0A?style=flat-square&logo=sqlite&logoColor=E10600" alt="SQLite" />
@@ -86,7 +78,7 @@
     </td>
   </tr>
   <tr>
-    <td><code>SYSTEMS   // >></code></td>
+    <td><img src="https://img.shields.io/badge/UNIX_&_LINUX-E10600?style=flat-square" alt="Unix & Linux" /></td>
     <td>
       <img src="https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=E10600" alt="Linux" />
       <img src="https://img.shields.io/badge/Unix-0A0A0A?style=flat-square&logo=freebsd&logoColor=E10600" alt="Unix" />
@@ -95,7 +87,7 @@
     </td>
   </tr>
   <tr>
-    <td><code>TOOLING   // >></code></td>
+    <td><img src="https://img.shields.io/badge/DEV_TOOLING-E10600?style=flat-square" alt="Dev Tooling" /></td>
     <td>
       <img src="https://img.shields.io/badge/Vim-0A0A0A?style=flat-square&logo=vim&logoColor=E10600" alt="Vim" />
       <img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=E10600" alt="Git" />
@@ -107,28 +99,24 @@
 
 ---
 
-## `03 // DEPLOYED_PROJECTS`
-
-<pre><code>┌─(scarlet@linux)-[~/projects]
-└─$ tree -L 1
-.
-└── vim-hexcolors/</code></pre>
+## <img src="https://img.shields.io/badge/03-E10600?style=flat-square" /> `FEATURED PROJECT`
 
 <table width="100%">
 <tr>
 <td>
 
-**`[01] HexColors // Vim Plugin`**
+<img src="https://img.shields.io/badge/PROJECT-HEXCOLORS_VIM_PLUGIN-E10600?style=flat-square&labelColor=0A0A0A" alt="HexColors" />
+<img src="https://img.shields.io/badge/LANG-VIMSCRIPT-0A0A0A?style=flat-square" alt="Vimscript" />
+<img src="https://img.shields.io/badge/STATUS-STABLE-E10600?style=flat-square" alt="Stable" />
 
-A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes and renders inline color indicators directly inside the editor buffer.
+<br><br>
 
-<pre><code>SPECIFICATIONS // >>
-  ├─ SYNTAX   : #RGB & #RRGGBB hexadecimal formats
-  ├─ ENGINE   : Native Vim text properties (+textprop)
-  └─ RUNTIME  : Vim 9.2+ with +termguicolors enabled</code></pre>
+A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`#RGB` and `#RRGGBB`) and renders real-time inline visual color indicators directly inside the editor buffer using native Vim `9.2+` text properties (`+textprop` & `+termguicolors`).
+
+<br>
 
 <a href="https://github.com/Scarlet-Crown/vim-hexcolors">
-  <img src="https://img.shields.io/badge/SOURCE_CODE_%2F%2F_GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=E10600" alt="View Repository" />
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY_%2F%2F_GITHUB-E10600?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="View Repository" />
 </a>
 
 </td>
@@ -137,17 +125,17 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes an
 
 ---
 
-## `04 // CORE_DOMAINS & TELEMETRY`
+## <img src="https://img.shields.io/badge/04-E10600?style=flat-square" /> `CORE_DOMAINS & TELEMETRY`
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b><code>[01] BACKEND & DATA ENGINEERING</code></b>
+      <img src="https://img.shields.io/badge/01-BACKEND_&_DATA_ENGINEERING-E10600?style=flat-square&labelColor=0A0A0A" alt="Backend & Data" />
       <br><br>
       Relational schema design, query optimization, and backend logic implementation using <b>Python</b>, <b>Java</b>, and <b>Node.js</b> backed by <b>MySQL</b>, <b>SQLite</b>, and <b>Oracle SQL</b>.
     </td>
     <td width="50%" valign="top">
-      <b><code>[02] UNIX SYSTEMS & WORKFLOW</code></b>
+      <img src="https://img.shields.io/badge/02-UNIX_SYSTEMS_&_WORKFLOW-E10600?style=flat-square&labelColor=0A0A0A" alt="Unix Systems" />
       <br><br>
       Tiling window manager customization, shell automation, and low-overhead development environments built around <b>Linux</b>, <b>Unix</b>, and custom <b>Vim</b> tooling.
     </td>
@@ -170,6 +158,6 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes an
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=38&section=footer&text=SCARLET-CROWN%20%2F%2F%20EOF&fontSize=13&fontColor=e10600&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=36&section=footer&text=SCARLET-CROWN%20%2F%2F%20END%20OF%20FILE&fontSize=13&fontColor=0A0A0A&fontAlignY=55" width="100%" />
 
 </div>
