@@ -150,13 +150,31 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
   </tr>
 </table>
 
-<div align="center">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="480" alt="GitHub Streak" />
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/SYSTEM-ONLINE-E10600?style=flat-square&labelColor=0A0A0A" alt="System Online" />
+      <br><br>
+      <img src="https://img.shields.io/badge/STACK-FULL--STACK-0A0A0A?style=flat-square" alt="Full-Stack" />
+      <br>
+      <img src="https://img.shields.io/badge/SEC-PENTESTING-0A0A0A?style=flat-square" alt="Pentesting" />
+      <br>
+      <img src="https://img.shields.io/badge/CLOUD-AWS-0A0A0A?style=flat-square" alt="AWS" />
+    </td>
+    <td width="52%" align="center" valign="middle">
+      <img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="100%" alt="GitHub Streak" />
+    </td>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/KERNEL-UNIX_%2F_LINUX-E10600?style=flat-square&labelColor=0A0A0A" alt="Kernel" />
+      <br><br>
+      <img src="https://img.shields.io/badge/SHELL-BASH_%2F_ZSH-0A0A0A?style=flat-square" alt="Shell" />
+      <br>
+      <img src="https://img.shields.io/badge/DB-SQL_ENGINES-0A0A0A?style=flat-square" alt="Databases" />
+      <br>
+      <img src="https://img.shields.io/badge/VCS-GIT_%2F_GITHUB-0A0A0A?style=flat-square" alt="Git" />
+    </td>
+  </tr>
+</table>
 
 ---
 
