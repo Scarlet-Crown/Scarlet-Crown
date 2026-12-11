@@ -135,6 +135,13 @@ A lightweight, zero-dependency Vim plugin that parses hexadecimal color codes (`
 
 ## <img src="https://img.shields.io/badge/04-E10600?style=flat-square" /> `CORE_DOMAINS & TELEMETRY`
 
+<div align="center">
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=Scarlet-Crown&theme=dark&background=0A0A0A&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=E10600&dates=888888&border_radius=0" width="90%" alt="GitHub Streak" />
+
+</div>
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
