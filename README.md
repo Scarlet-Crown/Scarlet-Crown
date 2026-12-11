@@ -1,22 +1,18 @@
 <!-- ========================================== -->
-<!-- HEADER: TERMINAL IDENTITY -->
+<!-- HEADER: RED TERMINAL -->
 <!-- ========================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=55&text=user%40kali:~%24&fontSize=21&fontColor=e10600&fontAlignY=50&desc=SYSTEM%20ONLINE&descAlign=90&descAlignY=50&descColor=cccccc" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=55&text=user%40kali:~%24&fontSize=21&fontColor=e10600&fontAlignY=50&desc=SYSTEM%20ONLINE&descAlign=90&descAlignY=50&descColor=e10600" width="100%" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1800&color=E10600&center=true&vCenter=true&width=650&lines=%5B%2B%5D+Connection+established.;%5B%2B%5D+Developer+environment+initialized.;Software+Development+%7C+Linux+%7C+Technology;Welcome+to+my+GitHub." alt="Terminal introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1800&color=E10600&center=true&vCenter=true&width=650&lines=%5B%2B%5D+Connection+established.;%5B%2B%5D+Access+granted.;Software+Development+%7C+Linux+%7C+Cybersecurity;Welcome+to+my+GitHub." alt="Terminal introduction" />
 
 </div>
 
 ---
-
-<!-- ========================================== -->
-<!-- ABOUT ME -->
-<!-- ========================================== -->
 
 ## `01 // ABOUT ME`
 
@@ -25,14 +21,15 @@
 <td width="65%" valign="middle">
 
 ```bash
-user@kali:~$ cat about_me.txt
+┌──[user@kali]
+└─$ cat about_me.txt
 
-Name       : Scarlet-Crown
-Role       : Software Developer
-Environment: Linux / Kali Linux
-Interests  : Software & Systems
-Focus      : Programming and Development
-Status     : Always Learning
+Name        : Scarlet-Crown
+Role        : Software Developer
+Environment : Kali Linux
+Interests   : Software & Systems
+Focus       : Programming and Development
+Status      : Always Learning
 ```
 
 I'm a developer and technology enthusiast interested in software development, Linux environments and computer systems.
@@ -48,11 +45,11 @@ I enjoy building personal projects, exploring programming languages and developi
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=kali&theme=dark" width="155" alt="Kali Linux logo" />
+<img src="https://cdn.simpleicons.org/kalilinux/E10600" width="145" alt="Kali Linux logo" />
 
 <br>
 
-<sub><code>LINUX ENVIRONMENT</code></sub>
+<img src="https://img.shields.io/badge/KALI_LINUX-0D0D0D?style=flat-square&logo=kalilinux&logoColor=E10600&labelColor=0D0D0D" />
 
 </td>
 </tr>
@@ -60,38 +57,35 @@ I enjoy building personal projects, exploring programming languages and developi
 
 ---
 
-<!-- ========================================== -->
-<!-- TECHNOLOGIES -->
-<!-- ========================================== -->
-
 ## `02 // TECHNOLOGIES & TOOLS`
-
-<div align="center">
 
 **PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,bash&theme=dark" />
-
-<br><br>
+<p>
+<img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=E10600" />
+<img src="https://img.shields.io/badge/C%2B%2B-0D0D0D?style=flat-square&logo=cplusplus&logoColor=E10600" />
+<img src="https://img.shields.io/badge/Java-0D0D0D?style=flat-square&logo=openjdk&logoColor=E10600" />
+<img src="https://img.shields.io/badge/Bash-0D0D0D?style=flat-square&logo=gnubash&logoColor=E10600" />
+</p>
 
 **DEVELOPMENT ENVIRONMENT**
 
-<img src="https://skillicons.dev/icons?i=linux,kali,vim,git,github,vscode&theme=dark" />
-
-</div>
+<p>
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=E10600" />
+<img src="https://img.shields.io/badge/Kali_Linux-0D0D0D?style=flat-square&logo=kalilinux&logoColor=E10600" />
+<img src="https://img.shields.io/badge/Vim-0D0D0D?style=flat-square&logo=vim&logoColor=E10600" />
+<img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=E10600" />
+<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=E10600" />
+</p>
 
 ---
-
-<!-- ========================================== -->
-<!-- FEATURED PROJECTS -->
-<!-- ========================================== -->
 
 ## `03 // FEATURED PROJECTS`
 
 <div align="center">
 
 <a href="https://github.com/Scarlet-Crown/vim-hexcolors">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Scarlet-Crown&repo=vim-hexcolors&bg_color=0D0D0D&title_color=E10600&text_color=CCCCCC&icon_color=E10600&border_color=333333" alt="HexColors repository" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Scarlet-Crown&repo=vim-hexcolors&bg_color=0D0D0D&title_color=E10600&text_color=CCCCCC&icon_color=E10600&border_color=E10600" alt="HexColors repository" />
 </a>
 
 </div>
@@ -108,38 +102,34 @@ A lightweight Vim plugin that detects hexadecimal color codes and displays visua
 
 ---
 
-<!-- ========================================== -->
-<!-- GITHUB STATISTICS -->
-<!-- ========================================== -->
-
 ## `04 // SYSTEM METRICS`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Scarlet-Crown&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E10600&icon_color=E10600&text_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Scarlet-Crown&show_icons=true&hide_border=false&bg_color=0D0D0D&title_color=E10600&icon_color=E10600&text_color=FFFFFF&border_color=E10600&include_all_commits=true" alt="GitHub statistics" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Scarlet-Crown&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E10600&text_color=FFFFFF" alt="Most used languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Scarlet-Crown&layout=compact&hide_border=false&bg_color=0D0D0D&title_color=E10600&text_color=FFFFFF&border_color=E10600" alt="Most used languages" />
 
 <br><br>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Scarlet-Crown&bg_color=0D0D0D&color=E10600&line=E10600&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Scarlet-Crown&bg_color=0D0D0D&color=E10600&line=E10600&point=E10600&area=true&hide_border=false&custom_title=CONTRIBUTION%20ACTIVITY" alt="Activity graph" />
 
 </div>
 
 ---
 
 <!-- ========================================== -->
-<!-- FOOTER -->
+<!-- FOOTER: RECTANGULAR TERMINAL -->
 <!-- ========================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e10600&height=85&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=45&section=footer&text=SCARLET-CROWN%20%2F%2F%20SYSTEM%20ONLINE&fontSize=15&fontColor=e10600&fontAlignY=55" width="100%" />
 
 <code>user@kali:~$ exit</code>
 
-<br>
+<br><br>
 
-<sub>SCARLET-CROWN // BUILD. LEARN. IMPROVE.</sub>
+<img src="https://img.shields.io/badge/BUILD-LEARN-IMPROVE-E10600?style=flat-square&labelColor=0D0D0D" />
 
 </div>
