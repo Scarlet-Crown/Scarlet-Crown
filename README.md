@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="assets/github-banner.jpg" width="720" alt="ASCII Red Hands Banner" />
+<img src="assets/Github 1.jpg" width="720" alt="ASCII Red Hands Banner" />
 
 <br><br>
 
