@@ -8,6 +8,10 @@
 
 <br>
 
+<img src="assets/github-banner.jpg" width="720" alt="ASCII Red Hands Banner" />
+
+<br><br>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1800&color=E10600&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=scarlet%40linux:~%24+Full-Stack+Development+%7C+Pentesting+%7C+Unix;scarlet%40linux:~%24+Python+%7C+Java+%7C+PHP+%7C+JS+%7C+SQL+%7C+AWS" alt="Terminal Banner" />
 
 </div>
